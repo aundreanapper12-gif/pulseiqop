@@ -10,25 +10,26 @@ const siteUrl = "https://www.pulseiqoperations.online";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "PulseIQ Operations | Know where your money goes", template: "%s | PulseIQ Operations" },
-  description: "Understand your business expenses, payroll, missed leads, and repeat work. Start a 14-day no-card PulseIQ trial and turn operating data into practical next steps.",
+  title: { default: "PulseIQ Operations | Virtual Reception & Business Intelligence", template: "%s | PulseIQ Operations" },
+  description: "Explore planned virtual receptionist services, lead capture, appointment scheduling, and existing business operations analytics.",
   applicationName: "PulseIQ Operations",
   icons: { icon: [{ url: "/pulseiq-solutions-icon.png", type: "image/png", sizes: "512x512" }], apple: [{ url: "/pulseiq-solutions-icon.png", type: "image/png", sizes: "512x512" }] },
-  keywords: ["business operations analytics", "profit leak analysis", "small business analytics", "operational intelligence", "labor cost analysis", "missed lead analysis", "business performance dashboard", "profit improvement", "operations consulting"],
-  authors: [{ name: "PulseIQ Operations" }], creator: "PulseIQ Operations", publisher: "PulseIQ Operations", category: "Business Analytics", alternates: { canonical: "/" },
-  openGraph: { type: "website", url: siteUrl, siteName: "PulseIQ Operations", title: "PulseIQ Operations | Know where your money goes", description: "Turn business data into prioritized financial and operational decisions with transparent assumptions and executive-ready analysis." },
-  twitter: { card: "summary_large_image", title: "PulseIQ Operations | Know where your money goes", description: "Identify costly operational gaps, quantify financial impact, and prioritize the decisions that matter most." },
+  keywords: ["virtual receptionist", "call answering service", "lead intake", "appointment scheduling", "business operations analytics", "profit leak analysis", "small business analytics", "operational intelligence", "labor cost analysis", "missed lead analysis", "business performance dashboard", "profit improvement", "operations consulting"],
+  authors: [{ name: "PulseIQ Operations" }], creator: "PulseIQ Operations", publisher: "PulseIQ Operations", category: "Business Services", alternates: { canonical: "/" },
+  openGraph: { type: "website", url: siteUrl, siteName: "PulseIQ Operations", title: "PulseIQ Operations | Virtual Reception & Business Intelligence", description: "Human virtual reception and intelligent business operations. Express interest in the upcoming receptionist service or explore existing analytics tools." },
+  twitter: { card: "summary_large_image", title: "PulseIQ Operations | Virtual Reception & Business Intelligence", description: "Virtual reception, customer experience and business operations analytics." },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
   verification: { google: "VwlG8w2T82XWnxuSVl8RnMHezQMB1gfMts5OTen1RYc" },
 };
 
-const websiteSchema = { "@context": "https://schema.org", "@type": "WebSite", name: "PulseIQ Operations", url: siteUrl, description: "Operational profit intelligence for growing service businesses." };
+const websiteSchema = { "@context": "https://schema.org", "@type": "WebSite", name: "PulseIQ Operations", url: siteUrl, description: "Planned virtual reception and existing operational analytics for growing service businesses." };
 const organizationSchema = { "@context": "https://schema.org", "@type": "Organization", name: "PulseIQ Operations", url: siteUrl, email: contactEmail, description: "Business operations analytics focused on profit leakage, labor, missed leads, rework, customer experience, and operational decision support." };
 const softwareSchema = { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "PulseIQ Business Workspace", applicationCategory: "BusinessApplication", operatingSystem: "Web", url: `${siteUrl}/workspace`, description: "A browser-based business diagnostic that compares actuals with targets, ranks potential money leaks, models recovery scenarios, and creates a prioritized action plan.", offers: { "@type": "Offer", price: "0", priceCurrency: "USD", description: "14-day Premium Trial available with no credit card required." } };
 const serviceSchema = { "@context": "https://schema.org", "@type": "Service", name: "PulseIQ Operations Profit Leak Analysis", provider: { "@type": "Organization", name: "PulseIQ Operations", url: siteUrl }, serviceType: "Business operations analytics and profit leak analysis", areaServed: "US", description: "Operational analysis that helps businesses identify costly gaps and connect financial signals to root-cause questions and prioritized actions.", hasOfferCatalog: { "@type": "OfferCatalog", name: "PulseIQ Analysis Services", itemListElement: [{ "@type": "Offer", priceCurrency: "USD", price: "149", itemOffered: { "@type": "Service", name: "Quick Leak Check", description: "Focused review of one operational question and one dataset." } }, { "@type": "Offer", priceCurrency: "USD", price: "399", itemOffered: { "@type": "Service", name: "Profit Leak Analysis", description: "Broader operational analysis using up to four data sources." } }, { "@type": "Offer", priceCurrency: "USD", price: "199", priceSpecification: { "@type": "UnitPriceSpecification", price: "199", priceCurrency: "USD", unitText: "MONTH" }, itemOffered: { "@type": "Service", name: "Monthly Pulse", description: "Recurring monthly performance review and action prioritization." } }] } };
 
 const utilityLinks = [
-  ["Start 14-Day Trial", "/trial"], ["Dashboard", "/dashboard"], ["Workspace", "/workspace"], ["Free Calculators", "/calculators"], ["Insights", "/insights"], ["Free Checklist", "/resources/profit-leak-checklist"], ["About", "/about"], ["Pricing", "/pricing"], ["Delivery process", "/next-steps"], ["FAQ", "/faq"], ["Methodology", "/methodology"], ["Privacy", "/privacy"], ["Terms", "/terms"],
+  ["Reception Services", "/#services"], ["Reception Pricing", "/#pricing"],
+  ["Start 14-Day Trial", "/trial"], ["Dashboard", "/dashboard"], ["Workspace", "/workspace"], ["Free Calculators", "/calculators"], ["Insights", "/insights"], ["Free Checklist", "/resources/profit-leak-checklist"], ["About", "/about"], ["Analytics Pricing", "/pricing"], ["Delivery process", "/next-steps"], ["FAQ", "/faq"], ["Methodology", "/methodology"], ["Privacy", "/privacy"], ["Terms", "/terms"],
 ] as const;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
